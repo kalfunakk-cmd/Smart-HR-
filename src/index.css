@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+:root {
+  font-family: var(--font-sans);
+  --accent-color: #2563eb;
+  --accent-color-light: #dbeafe;
+  --accent-color-dark: #1e40af;
+}
+
+.dark {
+  --accent-color: #3b82f6;
+  --accent-color-light: #1e293b;
+  --accent-color-dark: #60a5fa;
+}
+
+body {
+  direction: rtl;
+  @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.dark .glass {
+  @apply bg-slate-900/80 border-slate-800;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--accent-color-dark) 0%, var(--accent-color) 100%);
+}
+
+.arabic-text {
+  font-family: 'Cairo', sans-serif;
+}

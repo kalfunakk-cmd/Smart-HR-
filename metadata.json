@@ -1,0 +1,7 @@
+{
+  "name": "الخبير الذكي - Smart HR Expert",
+  "description": "منصة ذكاء اصطناعي متقدمة لمساعدة الموظفين في فهم سياسات وإجراءات الموارد البشرية.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
